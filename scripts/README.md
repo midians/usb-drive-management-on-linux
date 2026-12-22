@@ -4,8 +4,8 @@ A menu that mounts, formats and tests USB drives, using the same tools as the gu
 
 It needs Debian, Ubuntu or a distribution based on them. If a tool is missing, it tells you which package to install.
 
-> [!WARNING]
-> This version has passed simulated checks but has not yet been tested on real drives. Use practice mode first, and only use drives whose data you can afford to lose.
+> [!NOTE]
+> Mounting, formatting, the read scan and the speed test have been tested on Linux with a practice disk image. The fake-capacity test has only been checked with simulated results. Try practice mode first, and check the drive before you confirm.
 
 ## Run it
 

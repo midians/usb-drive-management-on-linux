@@ -325,7 +325,7 @@ Pass completed, 0 bad blocks found.<span class="bd"><span class="badge">1</span>
 <pre class="plain">lsblk -f <button class="copy" type="button" title="Copy command" aria-label="Copy command" data-copy="lsblk -f">&#x2398;</button></pre></section>
 <section id="scripts-readme"><h2>7. The script: usb-manager.sh</h2><p>A menu that mounts, formats and tests USB drives, using the same tools as the guides. It shows a progress bar or a timer for anything slow.</p>
 <p>It needs Debian, Ubuntu or a distribution based on them. If a tool is missing, it tells you which package to install.</p>
-<div class="warn"><b>Warning:</b> This version has passed simulated checks but has not yet been tested on real drives. Use practice mode first, and only use drives whose data you can afford to lose.</div>
+<div class="tip"><b>Note:</b> Mounting, formatting, the read scan and the speed test have been tested on Linux with a practice disk image. The fake-capacity test has only been checked with simulated results. Try practice mode first, and check the drive before you confirm.</div>
 <h3 id="scripts-readme--run-it">Run it</h3>
 <p>Download <code>usb-manager.sh</code>, open a terminal in that folder, and allow it to run:</p>
 <pre class="plain">chmod +x usb-manager.sh <button class="copy" type="button" title="Copy command" aria-label="Copy command" data-copy="chmod +x usb-manager.sh">&#x2398;</button></pre>
